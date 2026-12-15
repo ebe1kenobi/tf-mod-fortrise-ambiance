@@ -1,0 +1,13 @@
+{
+  "name": "Ambiance",
+  "version": "1.1.0",
+  "author": "ebe1.kenobi",
+  "description": "Living scenery: colour stains and tombstones where archers die, ambient sounds per tower, birds and butterflies that flee.",
+  "dll": "TFModFortRiseAmbiance.dll",
+  "dependencies": [
+    {
+      "name": "FortRise",
+      "version": "5.3.3"
+    }
+  ]
+}
